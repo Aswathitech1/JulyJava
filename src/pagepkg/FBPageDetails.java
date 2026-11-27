@@ -21,6 +21,7 @@ WebDriver driver;
 	
 	//ActionMethods
 	public void setValues(String UN,String PSWD) {
+		driver.manage.timesout.implicitWait(Duration.ofseconds(10));
 		driver.findElement(email).sendKeys(UN);
 		driver.findElement(pass).sendKeys(PSWD);	
 	}
